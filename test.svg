@@ -1,0 +1,26 @@
+<svg width="800" height="800" xmlns="http://www.w3.org/2000/svg">
+
+<rect x="0" y="0" width="800" height="800" style="fill:white;stroke-width:3;stroke:black"/>
+
+<style>
+svg text{
+text-anchor: middle;
+dominant-baseline: middle;
+}
+</style>
+
+<polyline points="0,0 10,10 50,90 600,0 " style="fill:none;stroke:rgb(0,0,0);stroke-width:3" />
+
+<rect width="200" height="100" x="100" y="100" rx="20" ry="20" style="fill:rgb(0,0,255);stroke:rgb(255,0,0);stroke-width:3" />
+
+<rect width="40" height="20" x="100" y="100" rx="4" ry="4" style="fill:rgb(0,0,255);stroke:rgb(255,0,0);stroke-width:3" />
+
+<text x="40" y="400" font-size="35" style="fill:rgb(0,200,0);stroke:none;stroke-width:3">Hello</text>
+
+<path d="M 600 700 l -1.09278e-06 -175 q 1.09278e-06 -25 -25 -25 l -500 0 q -25 -0 -25 25 l -2.18557e-06 150 q 1.09278e-06 25 25 25 l 125 -4.37114e-06 " style="fill:none;stroke:rgb(255,0,0);stroke-width:3" />
+
+<rect width="300" height="200" x="350" y="400" rx="20" ry="20" style="fill:rgb(128,128,192);stroke:rgb(0,0,250);stroke-width:3" />
+<text x="500" y="450" font-size="30" style="fill:none;stroke:rgb(0,0,0);stroke-width:3">Title</text>
+<text x="500" y="550" font-size="25" style="fill:none;stroke:rgb(0,0,0);stroke-width:3">footer</text>
+
+</svg>

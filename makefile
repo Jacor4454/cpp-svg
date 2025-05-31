@@ -1,4 +1,4 @@
-NAME=blank
+NAME=svg
 CPPFLAGS=
 #-fsanitize=address -g
 COMPILER=g++
@@ -17,8 +17,8 @@ test: test.o object
 clean:
 	rm ./objects/*
 
-object: #link things here
-	ld -r -o $(NAME).o
+object: class_svg.o graphics.o #link things here
+	ld -r -o $(NAME).o $(OBJDIR)class_svg.o $(OBJDIR)graphics.o 
 
 main.o:
 	$(COMPILER) $(CPPFLAGS) -c -o $(OBJDIR)main.o main.cpp
@@ -27,3 +27,8 @@ test.o:
 	$(COMPILER) $(CPPFLAGS) -c -o $(OBJDIR)test.o $(TESTDIR)test.cpp
 
 # add more links here
+class_svg.o:
+	$(COMPILER) $(CPPFLAGS) -c -o $(OBJDIR)class_svg.o $(SRCDIR)class_svg.cpp
+
+graphics.o:
+	$(COMPILER) $(CPPFLAGS) -c -o $(OBJDIR)graphics.o $(SRCDIR)graphics/Base.cpp
