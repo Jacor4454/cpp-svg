@@ -1,6 +1,6 @@
 #include "Base.h"
 
-std::string getColour(HEXcolour cl){
+std::string Graphic::getColour(Graphic::HEXcolour cl){
     if(cl.H > 0)
         return "none";
     
