@@ -17,6 +17,7 @@ class SVG{
     SVG();
     void add(BaseGraphic*);
     void save(std::string);
+    std::string get();
 
 };
 
